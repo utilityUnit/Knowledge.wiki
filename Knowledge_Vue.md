@@ -23,4 +23,4 @@ Rather than doing this manually in your handler, Vue offers an event modifier to
 ### v-cloak
 Before Vue mount into the page, you can see the unparsed {{tags}} for a fraction of a second.
 v-cloak is a attribute that you can add to a element you want to hide, while Vue is mounting.
-Soon as Vue is ready, this attribute is removed.
+Soon as Vue is ready, this attribute is removed. [v-cloak] {display: none}
