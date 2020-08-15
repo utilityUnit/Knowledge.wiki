@@ -5,6 +5,7 @@ v-bind:value  =>shorthand=> :value
 v-model="email"
 
 ### Method and event handling
+
 v-on:click="process" 
 var vm = new Vue({
   el: '#app',
