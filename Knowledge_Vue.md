@@ -6,7 +6,7 @@ v-model="email"
 
 ### Method and event handling
 
-v-on:click="process" 
+v-on:click="process" <br>
 var vm = new Vue({
   el: '#app',
   data: {
