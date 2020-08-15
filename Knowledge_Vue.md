@@ -1,0 +1,1 @@
+1 way data binding: v-bind:value  =>shorthand=> :value 
