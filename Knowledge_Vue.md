@@ -47,3 +47,7 @@ new Vue({
 })
 // => "a is: 1"
 There are also other hooks which will be called at different stages of the instance’s lifecycle, such as mounted, updated, and destroyed. All lifecycle hooks are called with their this context pointing to the Vue instance invoking it.
+
+### Vue.js devtools
+
+Install the extension and Allow access to file URLs
