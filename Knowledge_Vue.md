@@ -24,3 +24,6 @@ Rather than doing this manually in your handler, Vue offers an event modifier to
 Before Vue mount into the page, you can see the unparsed {{tags}} for a fraction of a second.
 v-cloak is a attribute that you can add to a element you want to hide, while Vue is mounting.
 Soon as Vue is ready, this attribute is removed. [v-cloak] {display: none}
+
+### v-if v-else v-show
+The main difference between the two is that, v-if - Only renders the element to the DOM if the expression passes. v-show - Renders all elements to the DOM and then uses the CSS display property to hide elements if the expression fails. v-show - Does not support v-else, v-else-if.
